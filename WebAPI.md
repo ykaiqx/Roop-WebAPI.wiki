@@ -73,7 +73,7 @@ Name|Type|Illustrate
 code|Integer|
 message|String|
 data|Number|
-3. 示例:
+3. Example:
 ```json
 {
     "code": 200,
