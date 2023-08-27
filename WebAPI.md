@@ -2,7 +2,8 @@
 ### Request
 1. Url: /submit
 2. Method: POST
-3. Parameter:
+3. Format: Form.
+4. Parameter:
 
 Name|Type|Require|Illustrate
 ---|---|---|---
@@ -33,7 +34,8 @@ data|String|Token
 ### Request
 1. Url: /delete
 2. Method: POST
-3. Parameter:
+3. Format: JSON.
+4. Parameter:
 
 Name|Type|Require|Illustrate
 ---|---|---|---
