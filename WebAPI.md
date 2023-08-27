@@ -1,7 +1,7 @@
 ## Submit
 ### Request
-1. Url: /submit
-2. Method: POST
+1. Url: /submit.
+2. Method: POST.
 3. Format: Form.
 4. Parameter:
 
@@ -32,8 +32,8 @@ data|String|Token
 ```
 ## Delete
 ### Request
-1. Url: /delete
-2. Method: POST
+1. Url: /delete.
+2. Method: POST.
 3. Format: JSON.
 4. Parameter:
 
@@ -59,8 +59,8 @@ data|String|
 ```
 ## Get State
 ### Request
-1. Url: /get_state
-2. Method: GET
+1. Url: /get_state.
+2. Method: GET.
 3. Parameter:
 
 Name|Type|Require|Illustrate
@@ -85,8 +85,8 @@ data|Number|
 ```
 ## Download
 ### Request
-1. Url: /download
-2. Method: GET
+1. Url: /download.
+2. Method: GET.
 3. Parameter:
 
 Name|Type|Require|Illustrate
